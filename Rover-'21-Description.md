@@ -1,1 +1,0 @@
-Rover '21 Description wiki
